@@ -1,0 +1,154 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.limite-secao{
+    width: 100%;
+    max-width: 1024px;
+    margin: 0 auto;
+}
+
+.TOPO{
+    background-color: #2f86d6;
+}
+
+.logo{
+    padding: 35px 0px;
+    position: relative;
+}
+
+.topo-logo{
+    position: relative;
+}
+
+.topo-logo img{
+    width: 80px;
+}
+
+.topo-logo div{
+    position: absolute;
+    top: 0;
+    left: 95px;
+}
+
+.links{
+    position: absolute;
+    top: 65px;
+    right: 0;
+}
+
+.topo-logo p{
+    color: #fff;
+    font-weight: 600;
+}
+
+.links a{
+    font-size: 18px;
+    padding: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    color: #fff;
+}
+
+.preco{
+    padding: 100px 0px;
+}
+
+.preco table{
+    margin: auto;
+}
+
+.celula-escondida{
+    visibility: hidden;
+}
+
+.celula-cabeçalho{
+    background-color: #f1f3f7;
+    text-align: center;
+    padding: 20px 40px;
+    border-bottom: 1px solid #f1f3f7;
+    border-right: 1px solid #f1f3f7;
+}
+
+.celula-cabeçalho p{
+    font-size: 14px;
+    font-weight: 500;
+    color: #a8a4a4;
+}
+
+.celula-cabeçalho h2{
+    font-size: 36px;
+}
+
+table td{
+    text-align: center;
+    padding: 20px 40px;
+    border-bottom: 1px solid #f1f3f7;
+    border-right: 1px solid #f1f3f7;
+}
+
+.primeira-celula{
+    background-color: #f1f3f7;
+    font-weight: 500;
+    text-align: left;
+}
+
+.marcador-azul{
+    width: 20px;
+    height: 20px;
+    margin: auto;
+    background-color: #2f86d6;
+    border-radius: 100px;
+    }
+
+.RODAPE{
+    background-color: #2f86d6;
+    padding-top: 70px;
+}
+
+.rodape-logo{
+    width: 320px;
+    margin: auto;
+    position: relative;
+}
+
+.rodape-logo img{
+    width: 80px;
+}
+
+.rodape-logo div{
+    position: absolute;
+    top: 0;
+    left: 95px;
+}
+
+.rodape-logo p{
+    text-align: center;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.rodape-paragrafo{
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 20px 0px 70px;
+    color: #fff;
+}
+
+.rodape-copyright{
+    width: 100%;
+    background-color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+    padding: 20px 0px;
+}
+
+.rodape-copyright span{
+    color: #2f86d6;
+}
